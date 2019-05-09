@@ -1,1 +1,1 @@
-Welcome to the Meconcash-POSCalculator wiki!~~
+Welcome to the Meconcash-POSCalculator wiki!!!!
